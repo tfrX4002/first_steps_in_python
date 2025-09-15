@@ -80,3 +80,71 @@
 # print(course.replace('Data', 'Computer'))
 # print('Structures' in course)
 # print('Computer' in course)
+
+# temperature = 22
+
+# if temperature > 28:
+#     print("The weather is hot!")
+#     print("Drink plenty of water.")
+# elif temperature < 15:
+#     print("The weather is cold!")
+#     print("Wear warm clothes.")
+# else:
+#     print("The weather is nice!")
+# print("Done")
+
+# weight = float(input("Weight: "))
+# unit = input("(K)g or (L)bs: ")
+# if unit.upper() == "K":
+#     converted = float(weight) / 0.45
+#     print(f"Weight in Lbs: {converted}")
+# else:
+#     converted = float(weight) * 0.45
+#     print(f"Weight in Kgs: {converted}")
+# print("Done")
+
+# i = 1
+# while i <= 10:
+#     print(i * '*')
+#     i += 1
+# print("Done")
+
+# names = ["Jon", "Ryan", "Jane", "Alice"]
+# print(names)
+# print(names[0])
+# print(names[1])
+# print(names[2])
+# print(names[3])
+# names[0] = "John"
+# print(names[-1])
+# print(names[-2])
+# print(names[-3])
+# print(names[-4])
+# print(names[0:4])
+
+
+# numbers = [5, 2, 1, 4, 3]
+# numbers.insert(5, 6)
+# numbers.remove(3)
+# # numbers.clear()
+# numbers.sort()
+# print(numbers)
+# print(4 in numbers)
+# print(len(numbers))
+# print(3 in numbers)
+
+# numbers = [1, 2, 3, 4, 5]
+# for item in numbers:
+#     print(item)
+# print("done\n")
+
+# i = 0
+# while i < len(numbers):
+#     print(numbers[i])
+#     i += 1
+# print("Done")
+
+# numbers = range(4, 11)
+# numbers = range(1, 10, 2)
+# for number in numbers:
+#     print(number)
